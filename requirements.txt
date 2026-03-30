@@ -1,0 +1,29 @@
+ipykernel
+pandas
+numpy
+matplotlib
+plotly
+seaborn
+scikit-learn
+pymongo
+from_root
+dill
+certifi
+PyYAML
+boto3
+mypy-boto3-s3   # helps in working with aws 
+botocore
+fastapi
+python-multipart
+uvicorn
+jinja2
+imblearn
+
+# this command actually works closly with the file setup.py and pyproject.toml to install the package in editable mode, which means any changes made to the code will be reflected without needing to reinstall the package.
+
+# helps in installing the local padkage in our virtual environment and stores metadata and configuration in the pyproject.toml file, which is a modern way to manage Python project dependencies and build configurations.
+-e .
+
+# when you will run pip install -r requirements.txt, then it will show src in the list of installed packages, which means that the local package is successfully installed in editable mode.
+
+# when you will run pip list, you will see src in the list of installed packages, which confirms that the local package is successfully installed in editable mode.
