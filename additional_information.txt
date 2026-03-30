@@ -1,0 +1,11 @@
+whey __init__.py --> tells the local packages its location properly
+
+2. the workflow that we are following here:
+        a. constant
+        b. config_entity
+        c. artifact_entity
+        d. component
+        e. pipeline
+        f. app.py / demo.py
+
+3. in production level project we don't attach our keys normally (so that it is visible by everybody): we create env variable to handle such issues.
