@@ -9,3 +9,8 @@ whey __init__.py --> tells the local packages its location properly
         f. app.py / demo.py
 
 3. in production level project we don't attach our keys normally (so that it is visible by everybody): we create env variable to handle such issues.
+
+4. command in chatgpt for recruitere friendly readme.md file:
+I want you to create a beautiful looking readme file for me by using below doc/info. The idea of using this readme file is to impress the recruiters or visitors by showcasing the tools/techineques/services/featuures of this mlops projects.
+
+**paste the entire workflow here
